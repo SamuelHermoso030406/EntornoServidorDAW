@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #222;
+}
+
+header,
+footer {
+    background: #254b3b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+main {
+    max-width: 1050px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    overflow-x: auto;
+}
+
+a {
+    color: #254b3b;
+}
+
+article {
+    border-bottom: 1px solid #ccc;
+    padding: 15px 0;
+}
+
+img.noticia {
+    width: 220px;
+    max-width: 100%;
+}
+
+img.mini {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 15px 0;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 9px;
+    text-align: left;
+}
+
+th {
+    background: #e5eee8;
+}
+
+label {
+    display: block;
+    margin: 10px 0;
+}
+
+label input,
+label select,
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 7px;
+}
+
+textarea {
+    min-height: 90px;
+}
+
+button {
+    background: #254b3b;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+.calendario td {
+    height: 65px;
+    width: 14%;
+    vertical-align: top;
+}
+
+.calendario small {
+    display: block;
+}
+
+.ocupado,
+.mensaje {
+    background: #dcebdc;
+}
+
+.mensaje {
+    padding: 10px;
+}
